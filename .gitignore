@@ -1,0 +1,10 @@
+# renders and paid/generated audio stay local
+**/out/
+**/preview/
+**/data.js
+**/scene.html
+**/vo/*.mp3
+**/vo/*.wav
+**/vo/*.txt
+*.mp4
+__pycache__/
